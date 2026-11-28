@@ -167,10 +167,10 @@ section{position:relative}
 .stats b{display:block;font-family:'Cinzel',serif;font-size:1.8rem;color:var(--gold2);line-height:1.2}
 .stats small{font-size:.8rem;color:#d9ccaa}
 label.l{display:block;font-weight:700;margin:14px 0 6px;color:var(--gold2)}
-.in{width:100%;padding:14px 16px;border-radius:14px;border:1.5px solid rgba(217,180,90,.4);background:rgba(3,24,26,.55);color:var(--ivory);font-size:1.05rem;outline:none;transition:.2s}
-.in:focus{border-color:var(--gold2);box-shadow:0 0 0 3px rgba(217,180,90,.2)}
-.in::placeholder{color:#a9a08a}
-textarea.in{resize:vertical;min-height:96px}
+.inp{width:100%;padding:14px 16px;border-radius:14px;border:1.5px solid rgba(217,180,90,.4);background:rgba(3,24,26,.55);color:var(--ivory);font-size:1.05rem;outline:none;transition:.2s}
+.inp:focus{border-color:var(--gold2);box-shadow:0 0 0 3px rgba(217,180,90,.2)}
+.inp::placeholder{color:#a9a08a}
+textarea.inp{resize:vertical;min-height:96px}
 .seg{position:relative;display:grid;grid-template-columns:1fr 1fr;border-radius:16px;border:1.5px solid rgba(217,180,90,.4);background:rgba(3,24,26,.55);padding:4px}
 .seg button{position:relative;z-index:1;padding:13px 6px;border:0;background:none;color:#e0d6bb;font-weight:700;font-size:.95rem;cursor:pointer;transition:color .3s}
 .seg button.on{color:#2d2005}
@@ -284,7 +284,7 @@ footer p{color:#d9ccaa;margin-top:8px}
       <div class="stats"><div><b id="st-yes">0</b><small>إجمالي الحضور المؤكد</small></div><div><b id="st-n">0</b><small>عدد المسجلين</small></div></div>
       <form id="rsvp-form" novalidate>
         <label class="l" for="rname">الاسم الكريم</label>
-        <input class="in" id="rname" maxlength="60" autocomplete="name" placeholder="اكتب اسمك هنا...">
+        <input class="inp" id="rname" maxlength="60" autocomplete="name" placeholder="اكتب اسمك هنا...">
         <label class="l">تأكيد الحضور</label>
         <div class="seg" id="seg"><i></i><button type="button" class="on" data-v="yes">نعم، أؤكد حضوري 🤍</button><button type="button" data-v="no">أعتذر عن الحضور 🌷</button></div>
         <div id="compbox"><label class="l">عدد المرافقين (غيرك)</label>
@@ -302,8 +302,8 @@ footer p{color:#d9ccaa;margin-top:8px}
     <div class="panel glass reveal">
       <p style="text-align:center;color:#d9ccaa;font-size:.95rem">اكتب كلمة حلوة للعريس Shika والعروسة M لتبقى ذكرى جميلة ويراها الجميع</p>
       <form id="wish-form" novalidate>
-        <label class="l" for="wn">اسمك</label><input class="in" id="wn" maxlength="60" autocomplete="name" placeholder="اسمك...">
-        <label class="l" for="wm">تهنئتك</label><textarea class="in" id="wm" maxlength="500" rows="3" placeholder="اكتب تهنئتك ودعواتك للعروسين هنا..."></textarea>
+        <label class="l" for="wn">اسمك</label><input class="inp" id="wn" maxlength="60" autocomplete="name" placeholder="اسمك...">
+        <label class="l" for="wm">تهنئتك</label><textarea class="inp" id="wm" maxlength="500" rows="3" placeholder="اكتب تهنئتك ودعواتك للعروسين هنا..."></textarea>
         <button class="btn gold" type="submit" style="margin-top:16px">نشر التهنئة ✨</button>
         <div class="fb" id="wfb" role="status" aria-live="polite"></div>
       </form>
