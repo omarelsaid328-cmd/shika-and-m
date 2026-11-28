@@ -78,7 +78,9 @@ section{position:relative}
 /* ===== HERO ===== */
 .hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:70px 18px 40px}
 .arch{position:relative;width:min(70vw,270px);aspect-ratio:3/4;margin:0 auto 26px}
-.arch::before{content:"";position:absolute;inset:-9px;border-radius:999px 999px 18px 18px;background:conic-gradient(from 0deg,#a8812f,#fff3c4,#d9b45a,#7a5a1c,#f6e3a1,#a8812f);animation:spin 9s linear infinite;filter:blur(.3px)}
+.arch::before{content:"";position:absolute;inset:-9px;border-radius:999px 999px 18px 18px;background:conic-gradient(from var(--a),#a8812f,#fff3c4,#d9b45a,#7a5a1c,#f6e3a1,#a8812f);animation:ringspin 9s linear infinite}
+@property --a{syntax:'<angle>';initial-value:0deg;inherits:false}
+@keyframes ringspin{to{--a:360deg}}
 .arch::after{content:"";position:absolute;inset:-9px;border-radius:999px 999px 18px 18px;box-shadow:0 0 70px rgba(217,180,90,.35);pointer-events:none}
 .arch-in{position:absolute;inset:0;border-radius:999px 999px 14px 14px;overflow:hidden;background:var(--ink2);border:3px solid var(--ink)}
 .arch-in img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;transform:scale(1.04);animation:kb 14s ease-in-out infinite alternate}
